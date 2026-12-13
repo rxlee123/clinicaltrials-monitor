@@ -43,7 +43,7 @@
       "type": "array",
       "title": "Statuses",
       "editor": "stringList",
-      "description": "Match any of RECRUITING, NOT_YET_RECRUITING, ACTIVE_NOT_RECRUITING, COMPLETED, ENROLLING_BY_INVITATION.",
+      "description": "Match any of RECRUITING, NOT_YET_RECRUITING, ACTIVE_NOT_RECRUITING, COMPLETED, ENROLLING_BY_INVITATION. Allowed values are validated at runtime.",
       "items": {"type": "string"},
       "default": ["RECRUITING"]
     },
