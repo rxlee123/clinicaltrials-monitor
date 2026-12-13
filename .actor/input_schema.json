@@ -44,37 +44,15 @@
       "title": "Statuses",
       "editor": "stringList",
       "description": "Match any of RECRUITING, NOT_YET_RECRUITING, ACTIVE_NOT_RECRUITING, COMPLETED, ENROLLING_BY_INVITATION.",
-      "items": {
-        "type": "string",
-        "enum": [
-          "RECRUITING",
-          "NOT_YET_RECRUITING",
-          "ACTIVE_NOT_RECRUITING",
-          "COMPLETED",
-          "ENROLLING_BY_INVITATION"
-        ]
-      },
-      "default": [
-        "RECRUITING"
-      ],
-      "minItems": 1
+      "items": {"type": "string"},
+      "default": ["RECRUITING"]
     },
     "phases": {
       "type": "array",
       "title": "Phases",
       "editor": "stringList",
       "description": "Match any of EARLY_PHASE1, PHASE1, PHASE2, PHASE3, PHASE4, NA.",
-      "items": {
-        "type": "string",
-        "enum": [
-          "EARLY_PHASE1",
-          "PHASE1",
-          "PHASE2",
-          "PHASE3",
-          "PHASE4",
-          "NA"
-        ]
-      }
+      "items": {"type": "string"}
     },
     "maxResults": {
       "type": "integer",
