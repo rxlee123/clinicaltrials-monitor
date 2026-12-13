@@ -1,0 +1,12 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "study-found": {
+        "eventTitle": "Study found",
+        "eventDescription": "One distinct matching ClinicalTrials.gov record.",
+        "eventPriceUsd": 0.003
+      }
+    }
+  }
+}

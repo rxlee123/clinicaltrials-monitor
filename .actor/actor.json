@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "clinicaltrials-monitor",
+  "title": "ClinicalTrials.gov Study & Recruiting Trial Monitor",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "ClinicalTrials.gov Study & Recruiting Trial Monitor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "condition": {
+      "type": "string",
+      "title": "Condition",
+      "editor": "textfield",
+      "description": "Condition or disease, such as diabetes."
+    },
+    "intervention": {
+      "type": "string",
+      "title": "Intervention",
+      "editor": "textfield",
+      "description": "Drug, device or other intervention."
+    },
+    "query": {
+      "type": "string",
+      "title": "Query",
+      "editor": "textfield",
+      "description": "General registry search terms."
+    },
+    "sponsor": {
+      "type": "string",
+      "title": "Sponsor",
+      "editor": "textfield",
+      "description": "Lead sponsor search terms."
+    },
+    "country": {
+      "type": "string",
+      "title": "Country",
+      "editor": "textfield",
+      "description": "Full country name, such as United States."
+    },
+    "updatedAfter": {
+      "type": "string",
+      "title": "Updatedafter",
+      "editor": "textfield",
+      "description": "Only records posted strictly after this date (YYYY-MM-DD)."
+    },
+    "statuses": {
+      "type": "array",
+      "title": "Statuses",
+      "editor": "stringList",
+      "description": "Match any of RECRUITING, NOT_YET_RECRUITING, ACTIVE_NOT_RECRUITING, COMPLETED, ENROLLING_BY_INVITATION.",
+      "items": {
+        "type": "string",
+        "enum": [
+          "RECRUITING",
+          "NOT_YET_RECRUITING",
+          "ACTIVE_NOT_RECRUITING",
+          "COMPLETED",
+          "ENROLLING_BY_INVITATION"
+        ]
+      },
+      "default": [
+        "RECRUITING"
+      ],
+      "minItems": 1
+    },
+    "phases": {
+      "type": "array",
+      "title": "Phases",
+      "editor": "stringList",
+      "description": "Match any of EARLY_PHASE1, PHASE1, PHASE2, PHASE3, PHASE4, NA.",
+      "items": {
+        "type": "string",
+        "enum": [
+          "EARLY_PHASE1",
+          "PHASE1",
+          "PHASE2",
+          "PHASE3",
+          "PHASE4",
+          "NA"
+        ]
+      }
+    },
+    "maxResults": {
+      "type": "integer",
+      "title": "Maximum studies",
+      "description": "Stop at this many distinct matching studies.",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 25
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,117 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "studies": {
+      "title": "Studies",
+      "transformation": {
+        "fields": [
+          "nctId",
+          "studyUrl",
+          "briefTitle",
+          "officialTitle",
+          "overallStatus",
+          "phases",
+          "studyType",
+          "conditions",
+          "interventions",
+          "leadSponsor",
+          "sponsorClass",
+          "enrollmentCount",
+          "enrollmentType",
+          "startDate",
+          "primaryCompletionDate",
+          "lastUpdatePostDate",
+          "countries",
+          "locationsCount",
+          "eligibilitySummary",
+          "briefSummary"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "nctId": {
+            "label": "nctId",
+            "format": "text"
+          },
+          "studyUrl": {
+            "label": "studyUrl",
+            "format": "link"
+          },
+          "briefTitle": {
+            "label": "briefTitle",
+            "format": "text"
+          },
+          "officialTitle": {
+            "label": "officialTitle",
+            "format": "text"
+          },
+          "overallStatus": {
+            "label": "overallStatus",
+            "format": "text"
+          },
+          "phases": {
+            "label": "phases",
+            "format": "array"
+          },
+          "studyType": {
+            "label": "studyType",
+            "format": "text"
+          },
+          "conditions": {
+            "label": "conditions",
+            "format": "array"
+          },
+          "interventions": {
+            "label": "interventions",
+            "format": "array"
+          },
+          "leadSponsor": {
+            "label": "leadSponsor",
+            "format": "text"
+          },
+          "sponsorClass": {
+            "label": "sponsorClass",
+            "format": "text"
+          },
+          "enrollmentCount": {
+            "label": "enrollmentCount",
+            "format": "number"
+          },
+          "enrollmentType": {
+            "label": "enrollmentType",
+            "format": "text"
+          },
+          "startDate": {
+            "label": "startDate",
+            "format": "text"
+          },
+          "primaryCompletionDate": {
+            "label": "primaryCompletionDate",
+            "format": "text"
+          },
+          "lastUpdatePostDate": {
+            "label": "lastUpdatePostDate",
+            "format": "text"
+          },
+          "countries": {
+            "label": "countries",
+            "format": "array"
+          },
+          "locationsCount": {
+            "label": "locationsCount",
+            "format": "number"
+          },
+          "eligibilitySummary": {
+            "label": "eligibilitySummary",
+            "format": "object"
+          },
+          "briefSummary": {
+            "label": "briefSummary",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}
