@@ -1,5 +1,7 @@
 # ClinicalTrials.gov Study & Recruiting Trial Monitor
 
+**[Run Live on Apify Store](https://apify.com/rannyx/clinicaltrials-monitor)**
+
 Find recruiting studies or monitor changes to a research portfolio with the [ClinicalTrials.gov v2 API](https://clinicaltrials.gov/data-api/api). The Actor needs no registry API key. It returns one row per NCT ID, ordered by most recent update posting date.
 
 ## Example input
@@ -23,7 +25,7 @@ Combine `condition`, `intervention`, general `query` and lead `sponsor` search t
 
 Export JSON to preserve lists of conditions, countries, phases, intervention names and types, and the eligibility summary. Each record also includes titles, study type and status, sponsor and class, enrollment count and type, location count, dates, a summary and the registry link. Dates retain registry precision. Missing values appear as null or empty collections. See the [dataset view](.actor/dataset_schema.json).
 
-The proposed Apify event `study-found` costs $0.003 per returned study when Pay Per Event is enabled. Local and non-PPE runs skip event charging.
+The Apify event `study-found` costs $0.003 per returned study when Pay Per Event is enabled. Local and non-PPE runs skip event charging.
 
 ## Run locally
 
