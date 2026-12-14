@@ -3,6 +3,9 @@
 **[Run Live on Apify Store](https://apify.com/rannyx/clinicaltrials-monitor)**
 
 [apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
+
+Use the [Apify PPE cost calculator](https://rxlee123.github.io/tools/apify-ppe-roi-calculator.html) to estimate monthly fees from studies per run and your schedule.
+
 Find recruiting studies or monitor changes to a research portfolio with the [ClinicalTrials.gov v2 API](https://clinicaltrials.gov/data-api/api). The Actor needs no registry API key. It returns one row per NCT ID, ordered by most recent update posting date.
 
 ## Example input
