@@ -44,3 +44,6 @@ The Apify SDK writes local results to `storage/datasets/default/`. Tests use sim
 ## Source and license
 
 Data comes from [ClinicalTrials.gov](https://clinicaltrials.gov/), maintained by the US National Library of Medicine. Check the linked record for current information and review the [registry terms](https://clinicaltrials.gov/about-site/terms-conditions). This independent tool provides registry information only. Consult a qualified clinician for medical decisions. The MIT license covers the code.
+
+
+- Technical Gist #21: [apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
